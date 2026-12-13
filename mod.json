@@ -1,0 +1,27 @@
+{
+	"name" : "Templates pack NT",
+	"description" : "Original VCMI default templates with new terrains (NT).<br><br>Enable the terrain mods required by each thematic pack. Towns New Views is an optional visual enhancement; it is not required for random map generation.",
+	"author" : "luk3Z",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"contact" : "luk3z [at] duck.com",
+	"version" : "1.3.0",
+	"modType" : "Templates",
+	"compatibility" :
+	{
+		"min" : "1.8.0"
+	},
+	"changelog" :
+    {
+        "1.0"   : [ "Initial release" ],
+		"1.1"   : [ "Added support for a new terrains in the Towns new views mod" ],
+		"1.2"   : [ "Czech translation by George King" ],
+		"1.3.0" : [ "VCMI 1.8 compatibility, corrected terrain identifiers and dependencies; existing templates retained" ]
+    },
+	"keepDisabled" : false,
+
+	"czech" : {
+		"name": "Balíček šablon",
+		"description": "Výchozí šablony VCMI s podporou nových terénů.<br><br>Povolte modifikace terénů vyžadované jednotlivými tematickými balíčky. Nové pohledy na města jsou volitelným grafickým doplňkem; pro generování náhodných map nejsou potřeba."
+	}
+}
