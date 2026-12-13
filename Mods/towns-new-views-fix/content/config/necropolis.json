@@ -1,158 +1,1635 @@
 {
 	"core:necropolis" : {
-        "town" : {
-            "mapObject" : {
-                "filters" : {
-      
-                    "village_1": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],
-                    "capitol" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],                                      
-                   
-                    "village_1_swamp": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2_swamp": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3_swamp": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village_swamp": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort_swamp" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel_swamp" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle_swamp" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],       
-                    "capitol_swamp" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],
-                  
-                    "village_1_snow": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2_snow": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3_snow": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village_snow": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort_snow" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel_snow" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle_snow" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],       
-                    "capitol_snow" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],
+		"town" : {
+			"mapObject" : {
+				"filters" : {
+					"village_1" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					],
 
-                    "village_1_icelands": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2_icelands": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3_icelands": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village_icelands": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort_icelands" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel_icelands" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle_icelands" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],       
-                    "capitol_icelands" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],
-					
-                    "village_1_sand": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2_sand": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3_sand": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village_sand": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort_sand" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel_sand" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle_sand" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],       
-                    "capitol_sand" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],
+					"village_1_swamp" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2_swamp" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3_swamp" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_swamp" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort_swamp" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel_swamp" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle_swamp" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol_swamp" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					],
 
-                    "village_1_dunes": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2_dunes": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3_dunes": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village_dunes": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort_dunes" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel_dunes" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle_dunes" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],       
-                    "capitol_dunes" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],
-					
-                    "village_1_wasteland": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2_wasteland": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3_wasteland": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village_wasteland": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort_wasteland" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel_wasteland" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle_wasteland" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],       
-                    "capitol_wasteland" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],
-					
-					"village_1_grass": ["allOf",["villageHall"],["noneOf", [ "fort" ],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_2_grass": ["allOf",["villageHall"],["tavern"],["noneOf", [ "fort" ],["blacksmith"],["mageGuild1"],["marketplace"],["townHall"]]]  ,               
-                    "village_3_grass": ["allOf",["villageHall"],["tavern"],["blacksmith"],["mageGuild1"],["marketplace"],["noneOf", [ "fort" ],["townHall"]]]  ,   
-                    "village_grass": ["allOf",["villageHall"],["tavern"],["marketplace"],["mageGuild1"],["townHall"],["noneOf", [ "fort" ]]  ],
-                    "fort_grass" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ],
-                    "citadel_grass" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-                    "castle_grass" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],       
-                    "capitol_grass" : [ "allOf", [ "castle"  ], [ "capitol"  ] ],
+					"village_1_snow" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2_snow" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3_snow" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_snow" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort_snow" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel_snow" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle_snow" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol_snow" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					],
+
+					"village_1_icelands" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2_icelands" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3_icelands" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_icelands" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort_icelands" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel_icelands" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle_icelands" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol_icelands" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					],
+
+					"village_1_sand" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2_sand" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3_sand" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_sand" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort_sand" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel_sand" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle_sand" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol_sand" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					],
+
+					"village_1_dunes" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2_dunes" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3_dunes" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_dunes" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort_dunes" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel_dunes" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle_dunes" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol_dunes" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					],
+
+					"village_1_wasteland" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2_wasteland" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3_wasteland" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_wasteland" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort_wasteland" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel_wasteland" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle_wasteland" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol_wasteland" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					],
+
+					"village_1_grass" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"tavern"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_2_grass" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"blacksmith"
+							],
+							[
+								"mageGuild1"
+							],
+							[
+								"marketplace"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_3_grass" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"townHall"
+							]
+						]
+					],
+					"village_grass" : [
+						"allOf",
+						[
+							"villageHall"
+						],
+						[
+							"tavern"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"fort"
+							]
+						]
+					],
+					"fort_grass" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel_grass" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle_grass" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol_grass" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					]
 				},
-				
-                "templates" : {
 
-                    "village_1": {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "AVCNECR0"},
-                    "village_2": {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "AVCNECR0"},
-                    "village_3": {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "AVCNECR0"},
-                    "village": {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "AVCNECR0"},
-                    "fort" : {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "necro-dirt/dirtnecrofort"},
-                    "citadel" : {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "necro-dirt/dirtnecrocitadel"},
-                    "castle" : {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "necro-dirt/dirtnecrocastle"},
-                    "capitol" : {"allowedTerrains":["dirt","lava","rough","subterra"], "animation" : "necro-dirt/dirtnecrocapitol"},
+				"templates" : {
+					"village_1" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "AVCNECR0"
+					},
+					"village_2" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "AVCNECR0"
+					},
+					"village_3" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "AVCNECR0"
+					},
+					"village" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "AVCNECR0"
+					},
+					"fort" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "necro-dirt/dirtnecrofort"
+					},
+					"citadel" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "necro-dirt/dirtnecrocitadel"
+					},
+					"castle" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "necro-dirt/dirtnecrocastle"
+					},
+					"capitol" : {
+						"allowedTerrains" : [
+							"dirt",
+							"lava",
+							"rough",
+							"subterra"
+						],
+						"animation" : "necro-dirt/dirtnecrocapitol"
+					},
 
+					"village_1_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroVillage"
+					},
+					"village_2_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroVillage"
+					},
+					"village_3_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroVillage"
+					},
+					"village_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroVillage"
+					},
+					"fort_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroFort"
+					},
+					"citadel_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroCitadel"
+					},
+					"castle_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroCastle"
+					},
+					"capitol_swamp" : {
+						"allowedTerrains" : [
+							"swamp"
+						],
+						"animation" : "necro-swamp/swampNecroCapitol"
+					},
 
-                    "village_1_swamp": {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroVillage"},
-                    "village_2_swamp": {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroVillage"},
-                    "village_3_swamp": {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroVillage"},
-                    "village_swamp": {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroVillage"},
-                    "fort_swamp" : {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroFort"},
-                    "citadel_swamp" : {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroCitadel"},
-                    "castle_swamp" : {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroCastle"},
-                    "capitol_swamp" : {"allowedTerrains":["swamp"], "animation" : "necro-swamp/swampNecroCapitol"},
-				
-                    "village_1_snow": {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroVillage"},
-                    "village_2_snow": {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroVillage"},
-                    "village_3_snow": {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroVillage"},
-                    "village_snow": {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroVillage"},
-                    "fort_snow" : {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroFort"},
-                    "citadel_snow" : {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroCitadel"},
-                    "castle_snow" : {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroCastle"},
-                    "capitol_snow" : {"allowedTerrains":["snow"], "animation" : "necro-snow/snowNecroCapitol"},
+					"village_1_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroVillage"
+					},
+					"village_2_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroVillage"
+					},
+					"village_3_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroVillage"
+					},
+					"village_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroVillage"
+					},
+					"fort_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroFort"
+					},
+					"citadel_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroCitadel"
+					},
+					"castle_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroCastle"
+					},
+					"capitol_snow" : {
+						"allowedTerrains" : [
+							"snow"
+						],
+						"animation" : "necro-snow/snowNecroCapitol"
+					},
 
-                    "village_1_icelands": {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroVillage"},
-                    "village_2_icelands": {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroVillage"},
-                    "village_3_icelands": {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroVillage"},
-                    "village_icelands": {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroVillage"},
-                    "fort_icelands" : {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroFort"},
-                    "citadel_icelands" : {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroCitadel"},
-                    "castle_icelands" : {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroCastle"},
-                    "capitol_icelands" : {"allowedTerrains":["icelands"], "animation" : "necro-icelands/icelandsNecroCapitol"},
+					"village_1_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroVillage"
+					},
+					"village_2_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroVillage"
+					},
+					"village_3_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroVillage"
+					},
+					"village_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroVillage"
+					},
+					"fort_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroFort"
+					},
+					"citadel_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroCitadel"
+					},
+					"castle_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroCastle"
+					},
+					"capitol_icelands" : {
+						"allowedTerrains" : [
+							"icelands"
+						],
+						"animation" : "necro-icelands/icelandsNecroCapitol"
+					},
 
-                    "village_1_sand": {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroVillage"},
-                    "village_2_sand": {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroVillage"},
-                    "village_3_sand": {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroVillage"},
-                    "village_sand": {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroVillage"},
-                    "fort_sand" : {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroFort"},
-                    "citadel_sand" : {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroCitadel"},
-                    "castle_sand" : {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroCastle"},
-                    "capitol_sand" : {"allowedTerrains":["sand"], "animation" : "necro-sand/sandNecroCapitol"},
+					"village_1_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroVillage"
+					},
+					"village_2_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroVillage"
+					},
+					"village_3_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroVillage"
+					},
+					"village_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroVillage"
+					},
+					"fort_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroFort"
+					},
+					"citadel_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroCitadel"
+					},
+					"castle_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroCastle"
+					},
+					"capitol_sand" : {
+						"allowedTerrains" : [
+							"sand"
+						],
+						"animation" : "necro-sand/sandNecroCapitol"
+					},
 
-                    "village_1_dunes": {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroVillage"},
-                    "village_2_dunes": {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroVillage"},
-                    "village_3_dunes": {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroVillage"},
-                    "village_dunes": {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroVillage"},
-                    "fort_dunes" : {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroFort"},
-                    "citadel_dunes" : {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroCitadel"},
-                    "castle_dunes" : {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroCastle"},
-                    "capitol_dunes" : {"allowedTerrains":["dunes"], "animation" : "necro-dunes/dunesNecroCapitol"},
+					"village_1_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroVillage"
+					},
+					"village_2_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroVillage"
+					},
+					"village_3_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroVillage"
+					},
+					"village_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroVillage"
+					},
+					"fort_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroFort"
+					},
+					"citadel_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroCitadel"
+					},
+					"castle_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroCastle"
+					},
+					"capitol_dunes" : {
+						"allowedTerrains" : [
+							"dunes"
+						],
+						"animation" : "necro-dunes/dunesNecroCapitol"
+					},
 
-                    "village_1_wasteland": {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroVillage"},
-                    "village_2_wasteland": {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroVillage"},
-                    "village_3_wasteland": {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroVillage"},
-                    "village_wasteland": {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroVillage"},
-                    "fort_wasteland" : {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroFort"},
-                    "citadel_wasteland" : {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroCitadel"},
-                    "castle_wasteland" : {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroCastle"},
-                    "capitol_wasteland" : {"allowedTerrains":["wasteland"], "animation" : "necro-wasteland/wastelandNecroCapitol"},
+					"village_1_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroVillage"
+					},
+					"village_2_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroVillage"
+					},
+					"village_3_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroVillage"
+					},
+					"village_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroVillage"
+					},
+					"fort_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroFort"
+					},
+					"citadel_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroCitadel"
+					},
+					"castle_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroCastle"
+					},
+					"capitol_wasteland" : {
+						"allowedTerrains" : [
+							"wasteland"
+						],
+						"animation" : "necro-wasteland/wastelandNecroCapitol"
+					},
 
-                    "village_1_grass": {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroVillage"},
-                    "village_2_grass": {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroVillage"},
-                    "village_3_grass": {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroVillage"},
-                    "village_grass": {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroVillage"},
-                    "fort_grass" : {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroFort"},
-                    "citadel_grass" : {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroCitadel"},
-                    "castle_grass" : {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroCastle"},
-                    "capitol_grass" : {"allowedTerrains":["grass"], "animation" : "necro-grass/grassNecroCapitol"},
-                }
-            }
-        }
+					"village_1_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroVillage"
+					},
+					"village_2_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroVillage"
+					},
+					"village_3_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroVillage"
+					},
+					"village_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroVillage"
+					},
+					"fort_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroFort"
+					},
+					"citadel_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroCitadel"
+					},
+					"castle_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroCastle"
+					},
+					"capitol_grass" : {
+						"allowedTerrains" : [
+							"grass"
+						],
+						"animation" : "necro-grass/grassNecroCapitol"
+					}
+				}
+			}
+		}
 	}
 }

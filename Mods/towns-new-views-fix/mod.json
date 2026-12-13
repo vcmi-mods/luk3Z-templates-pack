@@ -7,8 +7,7 @@
 	"contact" : "",
 	"version" : "1.0",
 	"modType" : "Compatibility",
-	"depends" :
-	[
+	"depends" : [
 		"towns-new-views",
 		"newtown-terrains.icelandterrain",
 		"newtown-terrains.deadlandterrain",
@@ -18,8 +17,7 @@
 		"asphalt-terrain"
 	],
 	"keepDisabled" : false,
-	"factions" :
-	[
+	"factions" : [
 		"config/castle.json",
 		"config/inferno.json",
 		"config/necropolis.json",

@@ -8,20 +8,19 @@
 	"version" : "1.0",
 	"modType" : "Compatibility",
 	"language" : "english",
-	"depends" :
-	[
+	"depends" : [
 		"newtown-terrains.icelandterrain"
 	],
 
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.8.0"
 	},
 
-	"changelog" :
-    {
-        "1.0"   : [ "Initial release" ]
-    },
+	"changelog" : {
+		"1.0" : [
+			"Initial release"
+		]
+	},
 
 	"keepDisabled" : false
 }

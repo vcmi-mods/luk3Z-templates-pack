@@ -2,14 +2,13 @@
 	"name" : "Desert 6LM10a",
 	"description" : "Added a new terrainTypes for unmodded template.",
 	"author" : "luk3Z",
-    "licenseName" : "Creative Commons Attribution-ShareAlike",
-    "licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
 	"contact" : "",
 	"version" : "1.0",
 	"modType" : "Templates",
 	"keepDisabled" : false,
-	"templates" :
-	[
+	"templates" : [
 		"desert-6lm10a.json"
 	]
 }
