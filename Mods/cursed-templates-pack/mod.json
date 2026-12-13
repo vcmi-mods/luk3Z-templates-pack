@@ -1,0 +1,28 @@
+{
+	"name" : "Cursed templates pack",
+	"description" : "Original VCMI default templates with cursed terrain.<br><br>To play these templates, you need to enable the following mod:<br>1. New terrains pack (created by: Ben Yan, zeryss)",
+	"author" : "luk3Z",
+	"licenseName" : "Creative Commons Attribution-ShareAlike",
+	"licenseURL" : "https://creativecommons.org/licenses/by-sa/4.0/",
+	"contact" : "luk3z [at] duck.com",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"language" : "english",
+	"depends" :
+	[
+		"newtown-terrains.spoiledland",
+		"newtown-terrains.deadlandterrain"
+	],
+
+	"compatibility" :
+	{
+		"min" : "1.8.0"
+	},
+
+	"changelog" :
+    {
+        "1.0"   : [ "Initial release" ]
+    },
+
+	"keepDisabled" : false
+}
